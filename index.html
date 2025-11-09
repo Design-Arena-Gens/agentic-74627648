@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital Finance ? Presentation</title>
+  <meta name="description" content="A concise, modern presentation on Digital Finance: trends, technologies, risks, and roadmap." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="/public/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar" role="banner">
+      <div class="brand">
+        <img src="/public/favicon.svg" alt="Logo" class="logo" />
+        <span class="title">Digital Finance</span>
+      </div>
+      <div class="actions">
+        <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">??</button>
+        <a id="downloadBtn" class="btn btn-outline" href="#" download>Download PDF</a>
+      </div>
+    </header>
+
+    <main id="main" class="main" role="main">
+      <section id="slidesContainer" class="slides" aria-live="polite" aria-atomic="true">
+        <!-- Slides will be injected here -->
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="nav">
+        <button id="prevBtn" class="btn" aria-label="Previous slide">? Prev</button>
+        <div class="progress">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+        <button id="nextBtn" class="btn" aria-label="Next slide">Next ?</button>
+      </div>
+      <div id="pagination" class="pagination" aria-label="Slide pagination"></div>
+      <div class="hint">Use ? ? or Space to navigate ? Press P for print</div>
+    </footer>
+  </div>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
